@@ -1,0 +1,32 @@
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 20000 in
+private theorem prime_bits {x : ℕ} (hx : x ≤ 1000000) (hb : P.testBit x = true) : x.Prime := by
+  apply SunMaskPrime.prime_of_testBit P 1000000 (by decide +kernel) (by decide +kernel) _ hx hb
+  intro d hd hp
+  have h : ∀ d ∈ List.range 1001, d.Prime →
+      P &&& (SunMaskPrime.mask d (1000000/d+1) <<< (2*d)) = 0 := by decide +kernel
+  exact h d (List.mem_range.mpr (by rw [show Nat.sqrt 1000000 = 1000 by decide +kernel] at hd; omega)) hp
+
+set_option maxRecDepth 20000 in
+/-- Every even input in the interval has a witness with smaller prime 5. -/
+theorem interval (n : ℕ) (hlo : 428 ≤ n) (hhi : n ≤ 1000000) (he : Even n) :
+    ∃ s : ℕ, 5<s ∧ s.Prime ∧ 5*s<n ∧ (n-(s+4)).Prime ∧ (2*s+9).Prime := by
+  apply sunMaskCover_sound P candidates (fun _ => prime_bits) (by decide +kernel) n hhi
+  let target := SunMaskPrime.mask 2 499787 <<< 428
+  apply sunMaskSubset target _ n (by decide +kernel)
+  obtain ⟨i,hi⟩ := he
+  have hm := SunMaskPrime.testBit_mask 2 499787 (i-214) (by omega)
+  have hidx : 2*(i-214) = n-428 := by omega
+  rw [hidx] at hm
+  simpa [target, Nat.testBit_shiftLeft, hlo] using hm
+
+theorem preceding_even : ¬ ∃ s : ℕ, 5<s ∧ s.Prime ∧ 5*s<426 ∧
+    (426-(s+4)).Prime ∧ (2*s+9).Prime := by
+  rintro ⟨s, hs, hp, hsmall, hleft, hright⟩
+  have check : ∀ i : Fin 86, ¬ ((5 : ℕ) < (i : ℕ) ∧ Nat.Prime (i : ℕ) ∧
+      (426-(i.val+4)).Prime ∧ (2*i.val+9).Prime) := by decide +kernel
+  exact check ⟨s, by omega⟩ ⟨hs,hp,hleft,hright⟩
+
+#print axioms preceding_even
+#print axioms interval
+end SunMillion
