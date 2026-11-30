@@ -1,0 +1,63 @@
+SheehanFactor
+'SheehanCertificate.second_cycle_of_connected_two_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+SheehanSwitch
+'SheehanSwitch.second_of_three_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+SheehanFour
+'SheehanFour.second_of_four_chords' depends on axioms: [propext, Classical.choice, Quot.sound]
+SheehanFamily
+'SheehanFamily.two_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+SheehanRegular
+'SheehanFamily.graph_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+SheehanParity
+'SheehanParity.even_chords_of_alternating_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+SheehanOrientation
+'SheehanOrientation.orientation' depends on axioms: [propext, Quot.sound]
+SheehanNine
+'SheehanNine.disjoint_colors' depends on axioms: [propext]
+'SheehanNine.red_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.green_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.graph_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.green_reachable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.green_not_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.green_no_shift' depends on axioms: [propext]
+'SheehanNine.nontrivial_cut_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.no_independent_dominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.redWalk_hamiltonian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.redWalk_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.alternateWalk_hamiltonian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.alternateWalk_new_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+SheehanInstance
+'SheehanNine.residual_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.arbitrary_index_no_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.small_cut_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.exact_h2_hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.exact_h2_conclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanNine.exact_domination_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+SheehanTen
+'SheehanTen.no_intermediate_green_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanTen.second_cycle_uses_at_least_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanTen.four_green_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanTen.second_hamiltonian_walk_uses_at_least_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanTen.alternateWalk_uses_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+SheehanTenInstance
+'SheehanTen.residual_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanTen.arbitrary_index_no_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanTen.nontrivial_cut_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanTen.exact_h2_hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanTen.exact_second_uses_at_least_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheehanTen.exact_four_chord_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+n=5: exact factor set agrees (1); all cuts agree; Hamilton cycles, domination, and matching agree on 0 survivors
+n=6: exact factor set agrees (4); all cuts agree; Hamilton cycles, domination, and matching agree on 0 survivors
+n=7: exact factor set agrees (30); all cuts agree; Hamilton cycles, domination, and matching agree on 0 survivors
+n=8: exact factor set agrees (248); all cuts agree; Hamilton cycles, domination, and matching agree on 0 survivors
+n=9: exact factor set agrees (2316); all cuts agree; Hamilton cycles, domination, and matching agree on 12 survivors
+n=10: exact factor set agrees (23687); all cuts agree; Hamilton cycles, domination, and matching agree on 307 survivors
+n=5 complete=True stages={'all': 1, 'disconnected': 0, 'shift_free': 0, 'cut_condition': 0}
+n=6 complete=True stages={'all': 4, 'disconnected': 1, 'shift_free': 0, 'cut_condition': 0}
+n=7 complete=True stages={'all': 30, 'disconnected': 7, 'shift_free': 0, 'cut_condition': 0}
+n=8 complete=True stages={'all': 248, 'disconnected': 71, 'shift_free': 0, 'cut_condition': 0}
+n=9 complete=True stages={'all': 2316, 'disconnected': 763, 'shift_free': 12, 'cut_condition': 12}
+n=10 complete=True stages={'all': 23687, 'disconnected': 8724, 'shift_free': 307, 'cut_condition': 307}
+n=11 complete=True stages={'all': 263652, 'disconnected': 105721, 'shift_free': 4763, 'cut_condition': 4763}
+n=12 complete=True stages={'all': 3178529, 'disconnected': 1364076, 'shift_free': 67855, 'cut_condition': 67855}
+Full Hamilton DFS and independent undirected three-cut reconnection agree for all 319 candidates.
