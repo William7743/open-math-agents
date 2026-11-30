@@ -1,0 +1,53 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+GapClassification
+'GapClassification.squarefree_semiprime_gap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapClassification.classify_square_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapClassification.square_witness_gap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapClassification.exists_square_witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+GapBlocks
+'GapBlocks.bounded_offsets_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+GapFirst
+'GapFirst.prescribed_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+GapDensity
+'GapDensity.exists_prime_add_twice_in_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+GapUnit
+'GapUnit.cofinal_squarefree_semiprime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+GapSpectrum
+'GapSpectrum.first_iff_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapSpectrum.recurs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapSpectrum.unbounded_recurring_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+GapConsequences
+'GapConsequences.every_odd_prime_is_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.unbounded_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.soluble_starts_of_hard_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+GapExample
+'GapExample.least_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+GapProgression
+'GapProgression.exists_large_prime_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+reference_entries=10000
+record n=1 offset=3 k=15
+record n=3 offset=5 k=55
+record n=11 offset=7 k=203
+record n=44 offset=13 k=1313
+record n=56 offset=19 k=2489
+record n=121 offset=29 k=7859
+record n=158 offset=31 k=10757
+record n=359 offset=43 k=32723
+record n=667 offset=47 k=64907
+record n=866 offset=79 k=143069
+record n=2623 offset=101 k=540047
+record n=2944 offset=149 k=899513
+record n=5171 offset=157 k=1648343
+record n=12839 offset=163 k=4212083
+record n=28706 offset=181 k=10424333
+record n=29947 offset=197 k=11837927
+record n=38002 offset=227 k=17304437
+record n=51551 offset=307 k=31746563
+record n=54206 offset=349 k=37957589
+record n=90407 offset=379 k=68672147
+record n=179831 offset=409 k=147269039
+record n=356809 offset=419 k=299181503
+record n=511928 offset=421 k=431220617
+record n=526558 offset=467 k=492023261
+record n=757492 offset=503 k=762289961
+verified=1000000 direct=328565 largest_first_offset=503
