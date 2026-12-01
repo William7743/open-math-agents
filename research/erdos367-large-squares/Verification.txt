@@ -1,0 +1,49 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Prerequisite Erdos367.erdos_367.parts.i.R2 verified Git blob 245d3e8236781883951f11d78e296158a77da3bc
+Checking Power367Square
+Checking Power367Count
+'Power367Count.large_square_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Power367Window
+'Power367Window.density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Power367Rare
+'Power367Rare.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Power367Rare.single_square_density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Power367Rare.h2_density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Power367Rare.h2_density_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Power367Rare.h2_hasDensity_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Power367Triple
+'Erdos367.h2_three_one_iff_finite_powerful_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos367.B_two_eq_iff_powerful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos367.triple_gt_cube_iff_powerful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos367.eventually_prod_B_two_Ico_three_le_cube_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Power367Reduction
+Checking Power367Equivalent
+'Power367Square.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_Erdos367_erdos_367_parts_i_R2_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_Erdos367_erdos_367_parts_i_R2_H2_R1.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Project checker: OMA.R_Erdos367_erdos_367_parts_i_R2.H2 kernel accepted; axioms within propext, Classical.choice, Quot.sound
+trial division agrees with the prime-power sieve for m=1..5000
+window starts checked: n=4..200000
+triple criterion: 199997 checks, 0 powerful triples
+k=3 r=1: violations=0, max_start/lhs/rhs=None
+k=3 r=2: violations=2, max_start/lhs/rhs=(9800, 263491335690022440000, 90392079680000000000)
+k=3 r=3: violations=5, max_start/lhs/rhs=(63000, 4400108498101209497676801000000000, 3938980639167000000000000000000000)
+k=4 r=1: violations=0, max_start/lhs/rhs=None
+k=4 r=2: violations=10, max_start/lhs/rhs=(23273, 9179899543738339290000, 6827502181268089827593)
+k=4 r=3: violations=29, max_start/lhs/rhs=(189000, 11605605070571732808824518953000000000, 8614550657858229000000000000000000000)
+k=6 r=1: violations=11, max_start/lhs/rhs=(57120, 234926334864000, 186365104128000)
+k=6 r=2: violations=110, max_start/lhs/rhs=(198911, 3484290689404747473256185856, 311382358497689439255735551)
+k=6 r=3: violations=216, max_start/lhs/rhs=(198911, 205670294827561207021119580590115699818496, 12320025459423955988847115235144777471)
+X=0 D=1 k=1: tail=0 <= sum=0 <= 0; window starts=0 <= 1
+X=1 D=1 k=3: tail=0 <= sum=0 <= 1; window starts=0 <= 12
+X=100 D=10 k=3: tail=0 <= sum=0 <= 10; window starts=0 <= 30
+X=121 D=10 k=3: tail=1 <= sum=1 <= 12; window starts=2 <= 37
+X=1000 D=1 k=1: tail=392 <= sum=601 <= 1000; window starts=391 <= 1001
+X=1000 D=2 k=3: tail=239 <= sum=351 <= 500; window starts=590 <= 1504
+X=10000 D=5 k=4: tail=1095 <= sum=1671 <= 2000; window starts=3878 <= 8003
+X=100000 D=20 k=6: tail=2946 <= sum=4428 <= 5000; window starts=16562 <= 30001
+X=200000 D=100 k=6: tail=1115 <= sum=1390 <= 2000; window starts=6624 <= 12000
+X=200000 D=500 k=6: tail=0 <= sum=0 <= 400; window starts=0 <= 2400
+All assertions passed within the stated finite ranges.
