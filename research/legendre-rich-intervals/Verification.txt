@@ -1,0 +1,33 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+SieveDiagonal
+'SieveDiagonal.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+SieveInterval
+'SieveInterval.correlation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SieveInterval.signal_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+SieveEnergy
+'SieveEnergy.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+SieveHarmonic
+'SieveHarmonic.log_le_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+SieveScale
+LegendreMass
+'LegendreMass.large_block_primes_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreMass.large_block_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+SieveWindows
+'SieveWindows.all_of_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SieveWindows.square_of_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+LegendreDensity
+'LegendreDensity.positive_proportion_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreDensity.positive_proportion' depends on axioms: [propext, Classical.choice, Quot.sound]
+LegendreSieve
+'LegendreSieve.long_starts_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSieve.all_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreSieve.square_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+LegendreRich
+'LegendreRich.rich_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreRich.lower_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LegendreRich.lower_density_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+N=64, intervals=192, primes=5978, minimum=13, maximum=50, above block threshold=192
+N=256, intervals=768, primes=75483, minimum=40, maximum=158, above block threshold=768
+N=512, intervals=1536, primes=272947, minimum=71, maximum=289, above block threshold=1536
