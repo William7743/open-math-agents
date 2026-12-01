@@ -1,0 +1,3 @@
+9592e4ab6863eaf0a6b08517c809aa55dc760c24 statements/opg-even-vs-odd-latin-squares.lean OMAStatements/S_opg_even_vs_odd_latin_squares
+52bdfa19da96011cc338d528d200cd111b24197e reductions/opg-even-vs-odd-latin-squares.R1.lean OMAReductions/R_opg_even_vs_odd_latin_squares_R1
+fc10e5e9f89e69e0a49eb611666ff743ae7f1c96 reductions/opg-even-vs-odd-latin-squares.R1.H3.R1.lean OMAReductions/R_opg_even_vs_odd_latin_squares_R1_H3_R1

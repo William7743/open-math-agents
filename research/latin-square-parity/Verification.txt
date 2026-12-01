@@ -1,0 +1,65 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling 47 modules
+OK AlonTarsiOrders.PadicDigits
+OK AlonTarsiOrders.ForestExpansion
+OK AlonTarsiOrders.PairingMobius
+OK AlonTarsiOrders.ClassificationEGF
+OK AlonTarsiOrders.PairingSign
+OK AlonTarsiOrders.SignCancellation
+OK AlonTarsiOrders.CircuitPolynomial
+OK Common.LatinSquare
+OK Common.WeightedPermanent
+OK AlonTarsiOrders.MatrixTree
+OK AlonTarsiOrders.ClassificationExpansion
+OK AlonTarsiOrders.PairingAlgebra
+OK Common.PermanentFormula
+OK AlonTarsiOrders.ClassificationLeibniz
+OK AlonTarsiOrders.BEST
+OK AlonTarsiOrders.PairingTokens
+OK AlonTarsiOrders.Lucas
+OK Common.DeterminantFormula
+OK AlonTarsiOrders.ClassificationWeights
+OK AlonTarsiOrders.ClassificationTransfer
+OK AlonTarsiOrders.Unipotent
+OK AlonTarsiOrders.SecondDigit
+OK AlonTarsiOrders.ClassificationPowers
+OK AlonTarsiOrders.FullLayers
+OK AlonTarsiOrders.ClassificationReduce
+OK AlonTarsiOrders.Pairing
+OK AlonTarsiOrders.CircuitDet
+OK AlonTarsiOrders.ClassificationClosure
+OK AlonTarsiOrders.ClassificationSeries
+OK AlonTarsiOrders.ClassificationRestrict
+OK AlonTarsiOrders.LadderSum
+OK AlonTarsiOrders.LadderReduction
+OK AlonTarsiOrders.ClassificationStructure
+OK AlonTarsiOrders.ClassificationSplit
+OK AlonTarsiOrders.PairingCongruence
+OK AlonTarsiOrders.FullLayerReduction
+OK AlonTarsiOrders.ClassificationLocal
+OK AlonTarsiOrders.ClassificationTheta
+OK AlonTarsiOrders.MainTheorems
+OK AlonTarsiOrders.ClassificationGF
+OK AlonTarsiOrders.ClassificationMarks
+OK AlonTarsiOrders.ClassificationCycles
+OK AlonTarsiOrders.ClassificationLetters
+OK AlonTarsiOrders.Classification
+OK AlonTarsiOrders.OrderTwentySix
+OK AlonTarsiOrders.Janssen
+OK Audit
+'AlonTarsiOrders.alonTarsiEvenOdd_26_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OMAStatements/S_opg_even_vs_odd_latin_squares.lean:40:8: warning: declaration uses `sorry`
+'LatinBridge.reduced_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latin26Prefix.residue_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latin26Prefix.candidate_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latin26Prefix.prime_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latin26Prefix.boundary_94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latin26Prefix.orders_below_120' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latin26Prefix.four_composite_neighbors' depends on axioms: [propext, Quot.sound]
+'LatinBridge.reduced_of_gap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatinBridge.reduced_of_gap_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatinBridge.reduced_below_94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatinBridge.reduced_except_94_118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatinBridge.reduced_below_120' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatinBridge.h3_iff_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
