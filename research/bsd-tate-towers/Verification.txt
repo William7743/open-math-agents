@@ -1,0 +1,52 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Prerequisite WeierstrassCurve.Affine.Rat.weakBSD.R1 verified Git blob 541c38008b3e3687f1f6ce2673073e7bf48e4b83
+OMAReductions/R_WeierstrassCurve_Affine_Rat_weakBSD_R1.lean:20:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMAReductions/R_WeierstrassCurve_Affine_Rat_weakBSD_R1.lean:136:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Prerequisite WeierstrassCurve.Affine.Rat.weakBSD.R1.H2.R1 verified Git blob bffd359b1fc0a5e23fa65bdc70a6583f86e878c2
+OMAReductions/R_WeierstrassCurve_Affine_Rat_weakBSD_R1_H2_R1.lean:19:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+Prerequisite WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R2 verified Git blob c1df8395326e0f273aae7be2bbada24ee7f88f49
+Checking TateEval
+'TateEval.towers' depends on axioms: [propext, Quot.sound]
+'TateEval.eval' depends on axioms: [propext, Quot.sound]
+'TateEval.eval_smul_shift' depends on axioms: [propext, Quot.sound]
+'TateEval.ker_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TateEval.quotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TateEval.two_nsmul_injective' depends on axioms: [propext, Quot.sound]
+Checking TateScalar
+'TateScalar.instModule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TateScalar.smul_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TateScalar.smul_coord_of_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TateScalar.instIsTorsionFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TateGenerate
+'TateGenerate.module_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TateFreeCard
+'TateFreeCard.quotient_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TateLift
+'TateLift.mem_range_eval_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TateDefect
+'TateDefect.step_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TateDefect.step_bijective_of_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TateDefect.card_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TateStructure
+'TateStructure.freeModule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TateStructure.log_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TateStructure.liftableEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TateStabilize
+'TateStabilize.eventually_step_bijective_and_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BSDComparison
+'BSDComparison.r2_of_r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDComparison.r2_iff_tateRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDComparison.main' depends on axioms: [propext, Classical.choice, Quot.sound]
