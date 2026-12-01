@@ -1,0 +1,39 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Prerequisite TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R2 verified Git blob 78794263f4fd0fdf1182c263f9b832bef6c472d0
+Prerequisite TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R3 verified Git blob 3170c6efe505df60d54ea82b3fbf301a691ebe45
+OMAReductions/R_TotalColoringConjecture_total_coloring_conjecture_variants_molloy_reed_R3.lean:18:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+Checking MRHost
+Checking MRHostDegree
+'MRHost.maxDegree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MRHostCut
+'MRHost.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MRHostSharp
+'MRHost.maxDegree_ge_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MRResidual
+'MRResidual.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MRResidual.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MRLocal
+'MRLocal.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MRLocal.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MRClique
+'MRClique.odd_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MRClique.bip_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MRClique.bip_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MRClique.bip_edge_symm' depends on axioms: [propext, Quot.sound]
+'MRClique.bip_edge_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MRProduct
+Checking MRProductExample
+Checking MRProductCore
+'MRProductCore.qualifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MRProductExample.odd_clique_box_bip_totalChromaticNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MRProductCore.qualifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MRResidual.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MRHost.maxDegree_ge_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+External PR 161253 head 003def24f2e386f6ae6025c635514594ca6698f1 proof blob 742f79787176253d1cc491c493f346c0b916fe7e target OMA.R_TotalColoringConjecture_total_coloring_conjecture_variants_molloy_reed_R3.H1 checker accepted kernel accepted; axioms within propext, Classical.choice, Quot.sound
+External PR 161231 head 55cda7382b0485e40a147a6bd9269a9aec9d9c0e proof blob 4140efcc2bb4a5764a545681f86382e3cb5d7f19 target OMA.R_TotalColoringConjecture_total_coloring_conjecture_variants_molloy_reed_R3.H2 checker accepted kernel accepted; axioms within propext, Classical.choice, Quot.sound
+Host checks: 1099 labelled input graphs, 27025 vertex deletions
+Product checks: 20 parameter pairs, every vertex and incident edge colored
