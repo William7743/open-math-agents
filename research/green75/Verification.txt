@@ -1,0 +1,25 @@
+AngleMedian
+'AngleMedian.exists_adjacent_add_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+AngleShear
+'AngleShear.exists_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ImbalanceMap
+'ImbalanceMap.affine_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImbalanceMap.cross_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImbalanceMap.imbalance_image_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImbalanceMap.imbalance_le_imbalance_add_card_sdiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+AxisMedian
+'Green75.exists_median_line_two_positive_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlopeFibers
+'SlopeFibers.exists_large_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoRay
+'TwoRay.exists_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+BalanceSize
+'BalanceSize.exists_line_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceSize.green75_through_301' depends on axioms: [propext, Classical.choice, Quot.sound]
+3x3 grid: 502 subsets passed 3 * min_imbalance <= |X| + 1
+Maximum min_imbalance: 1, attained by ((0, 0), (0, 1), (1, 0))
+With a collinear triple: 282 subsets, maximum 1 attained by ((0, 0), (0, 1), (0, 2), (1, 0), (1, 1))
+Rays 4 + 3, extras 3, line ((3, 0), (0, 4)): axes 1, total 4 <= 4
+Rays 3 + 4, extras 4, line ((5, 0), (0, 6)): axes 1, total 1 <= 5
+Rays 4 + 4, extras 2, line ((2, 0), (0, 5)): axes 0, total 0 <= 3
+Rays 3 + 3, extras 3, line ((3, 0), (0, 2)): axes 0, total 1 <= 4
