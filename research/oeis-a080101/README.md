@@ -22,6 +22,16 @@ The following three modules were additionally checked with the pinned upstream [
 
 After building the helper modules above, compile OriginalBridge, Reduction, then Equivalence in that environment. The audit of all bridge theorems, the reduction, and its converse reports only `propext`, `Classical.choice` and `Quot.sound`.
 
+## Arbitrarily long runs of zeros
+
+For every lower bound B and length L there is a starting index n >= B with a(n+j)=0 for every j<L. There are also positive terms beyond every cutoff. These theorems are unconditional. ZeroRuns.lean states both results directly for the original sequence. It also proves that the series of a(n) divided by the right endpoint of the nth prime gap converges (starting at n=1).
+
+The reciprocals of all primes have divergent sum. The reciprocals of composite prime powers have convergent sum: for bases b>=2 and exponents k>=2, the terms are bounded by the product of a convergent square-reciprocal series and a geometric series. Every nonempty gap contributes at least one distinct composite prime power. The reciprocal of its right endpoint is smaller than that power's reciprocal. Hence the right endpoints of nonempty gaps have convergent reciprocal sum, even if each is counted with its gap's multiplicity.
+
+If every sufficiently late block of L gaps met a nonempty gap, monotonicity would bound the right-prime reciprocal series by the sum of L shifts of the convergent subseries. This contradicts divergence. To find positive entries arbitrarily far out, take the square of a sufficiently large prime and locate the gap containing that square.
+
+For a replay in the pinned formal-conjectures environment, first compile TripleCriterion. Then compile ReciprocalPowers, EmptyGaps, WeightedGaps, NonemptyGaps, LongRuns, GapRuns and ZeroRuns in that order, writing each .olean beside its source.
+
 ## Finite replay
 
 The C++ program sieves the prime bases, generates their composite powers, and finds a separating prime for every consecutive triple starting at a power at most 10^12. It includes two powers above the boundary. Every separator is checked by trial division through its square root. A separate SymPy program reconstructs the powers and validates the generated CSV. A second replay tests **pairs**, where the five listed exceptions are important.
