@@ -1,0 +1,33 @@
+# Prime powers in consecutive-prime gaps (OEIS A080101)
+
+Let a(n) count all prime powers strictly between the nth and next primes (n starts at 1). Such a power must be composite. Whether a(n) is at most two for all n remains open. These files concern the tail n > 100000 in Left to Solve's reduction by @johnbeard.
+
+## Lean results
+
+* TripleCriterion.lean proves an equivalence for every zero-based cutoff index m. A bound of two in every gap starting at or after prime m is equivalent to the existence of a prime strictly between the outer terms of each consecutive triple of composite prime powers whose first term exceeds prime m.
+* BaseGap.lean shows that two distinct powers in one gap have distinct prime bases. This uses Bertrand's postulate. The exponents are at least two.
+* ShortGap.lean proves the bound unconditionally for gaps of width at most four.
+* RedmondSunGap.lean takes the Redmond–Sun conjecture as an explicit hypothesis. Of its ten exceptional pairs of perfect powers, exactly five have two prime-power endpoints. The formal pair_classified lemma gives this list as a necessary condition for a pair to share a gap. The formal tail_card_le_one lemma gives a bound of **one** on the entire tail under that conjecture.
+* AuditSupport.lean checks the axioms used by the named theorems.
+
+Use the formal-conjectures toolchain (Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474). In a Lake project with the matching Mathlib available, add this directory to LEAN_PATH in the Lake environment and compile RedmondSunGap, BaseGap, ShortGap, TripleCriterion, then AuditSupport with `lean -o Name.olean Name.lean`.
+
+## Finite replay
+
+The C++ program sieves the prime bases, generates their composite powers, and finds a separating prime for every consecutive triple starting at a power at most 10^12. It includes two powers above the boundary. Every separator is checked by trial division through its square root. A separate SymPy program reconstructs the powers and validates the generated CSV. A second replay tests **pairs**, where the five listed exceptions are important.
+
+```sh
+cd finite
+g++ -std=c++17 -O3 verify.cpp -o verify
+./verify witnesses.csv
+python audit.py witnesses.csv
+python verify_pairs.py
+```
+
+Use Python with SymPy (tested with 1.14.0). MinGW on Windows was tested with the additional linker flag `-static`. The CSV can be regenerated locally.
+
+* 80,070 triples passed. The final triple is (999966000289, 1000006000009, 1000066001089), with separating prime 1000006000093. This proves the numerical bound of two for prime gaps with left endpoint below that separating prime.
+* Among the 80,070 adjacent pairs, 80,065 have a separating prime; the five exceptions are (8,9), (25,27), (121,125), (2187,2197), (32761,32768). The across-boundary pair (999966000289, 1000006000009) has separator 999966000317.
+* These are finite computations outside the Lean kernel. The five pairs are recorded in the literature. This bundle supplies an independent reproduction within its stated range.
+
+[Original sequence](https://oeis.org/A080101) · [Known prime-power pairs](https://oeis.org/A068435) · [Perfect-power exceptions](https://oeis.org/A116086) · [Redmond–Sun conjecture](https://planetmath.org/redmondsunconjecture) · [Left to Solve step](https://lefttosolve.com/p/OeisA80101.conjecture.R1.H2)

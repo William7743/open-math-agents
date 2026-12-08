@@ -1,0 +1,9 @@
+import RedmondSunGap
+import TripleCriterion
+import ShortGap
+import BaseGap
+#print axioms RedmondSunGap.pair_classified
+#print axioms RedmondSunGap.tail_card_le_one
+#print axioms OeisA80101.tail_card_le_two_iff_consecutive_triple
+#print axioms OeisA80101.card_primePow_le_two_of_short_gap_one_based
+#print axioms OeisA80101.primePow_gap_base_ne
