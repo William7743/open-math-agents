@@ -6,11 +6,11 @@ Let a(n) count all prime powers strictly between the nth and next primes (n star
 
 * TripleCriterion.lean proves an equivalence for every zero-based cutoff index m. A bound of two in every gap starting at or after prime m is equivalent to the existence of a prime strictly between the outer terms of each consecutive triple of composite prime powers whose first term exceeds prime m.
 * BaseGap.lean shows that two distinct powers in one gap have distinct prime bases. This uses Bertrand's postulate. The exponents are at least two.
-* ShortGap.lean proves the bound unconditionally for gaps of width at most four.
+* AllShortGaps.lean proves the bound unconditionally for **every consecutive-prime gap of width at most six**, including the first four gaps. WidthSix.lean handles left endpoints above 9 using the fact that powers of two and three above 9 must differ by at least five (NearbySmooth.lean). ShortGap.lean supplies the width-four bound used for the small endpoints.
 * RedmondSunGap.lean takes the Redmond–Sun conjecture as an explicit hypothesis. Of its ten exceptional pairs of perfect powers, exactly five have two prime-power endpoints. The formal pair_classified lemma gives this list as a necessary condition for a pair to share a gap. The formal tail_card_le_one lemma gives a bound of **one** on the entire tail under that conjecture.
 * AuditSupport.lean checks the axioms used by the named theorems.
 
-Use the formal-conjectures toolchain (Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474). In a Lake project with the matching Mathlib available, add this directory to LEAN_PATH in the Lake environment and compile RedmondSunGap, BaseGap, ShortGap, TripleCriterion, then AuditSupport with `lean -o Name.olean Name.lean`.
+Use the formal-conjectures toolchain (Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474). In a Lake project with the matching Mathlib available, add this directory to LEAN_PATH in the Lake environment and compile RedmondSunGap, BaseGap, ShortGap, NearbySmooth, WidthSix, AllShortGaps, TripleCriterion, then AuditSupport with `lean -o Name.olean Name.lean`.
 
 ## Finite replay
 
