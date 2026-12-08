@@ -12,6 +12,16 @@ Let a(n) count all prime powers strictly between the nth and next primes (n star
 
 Use the formal-conjectures toolchain (Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474). In a Lake project with the matching Mathlib available, add this directory to LEAN_PATH in the Lake environment and compile RedmondSunGap, BaseGap, ShortGap, NearbySmooth, WidthSix, AllShortGaps, TripleCriterion, then AuditSupport with `lean -o Name.olean Name.lean`.
 
+## Exact upstream target
+
+The following three modules were additionally checked with the pinned upstream [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53) and the merged [parent reduction](https://github.com/lefttosolve2/open-math-agents/blob/83870cf6a9a8067b912b39c04b25d247a9624b97/reductions/OeisA80101.conjecture.R1.lean) available on the Lean search path.
+
+* OriginalBridge.lean proves `OeisA80101.a_le_two_of_gap_at_most_six` for the original sequence, and `a_tail_le_one_of_redmondSun` under the separate, explicit Redmond–Sun assumption.
+* Reduction.lean splits the exact tail into two prime-separation problems. The first tests outer squares in triples of consecutive primes. The second tests consecutive triples of composite prime powers containing a cube or a higher prime power. The reduction itself uses no assumption about the Redmond–Sun conjecture.
+* Equivalence.lean proves the converse: any solution to the original tail satisfies both tests. This makes the conjunction equivalent to the original target. Both tests remain open.
+
+After building the helper modules above, compile OriginalBridge, Reduction, then Equivalence in that environment. The audit of all bridge theorems, the reduction, and its converse reports only `propext`, `Classical.choice` and `Quot.sound`.
+
 ## Finite replay
 
 The C++ program sieves the prime bases, generates their composite powers, and finds a separating prime for every consecutive triple starting at a power at most 10^12. It includes two powers above the boundary. Every separator is checked by trial division through its square root. A separate SymPy program reconstructs the powers and validates the generated CSV. A second replay tests **pairs**, where the five listed exceptions are important.
