@@ -1,0 +1,2 @@
+T < 10^16: independent itertools.product + math.isqrt agrees on all 21 solutions.
+T < 10^12: direct forward enumeration of every m <= 1414213 agrees on all 19 solutions.

@@ -1,0 +1,2 @@
+'A352148.odd_shift_iff_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A352148.odd_shift_core_last' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "verdict": "accepted",
+  "file": "reductions/oeis-a352148.R1.H2.R1.lean",
+  "target": "OMA.R_oeis_a352148_R1.H2",
+  "theorem": "OMA.R_oeis_a352148_R1_H2_R1.main",
+  "prerequisite": "reductions/oeis-a352148.R1.lean",
+  "hypotheses": [
+    "\u2200 d M root : \u2115, 1 \u2264 d \u2192 d \u2264 9 \u2192\n    (\u2200 z \u2208 Nat.digits 10 M, z = 0 \u2228 z = 1) \u2192 10^14 \u2264 d*M \u2192\n    root % 4 = 3 \u2192 root^2 \u2260 1+8*d*M",
+    "\u2200 k c a : \u2115, 0 < k \u2192\n    (\u2200 z \u2208 Nat.digits 10 c, z = 0 \u2228 z = 1) \u2192 10049880 \u2264 Nat.sqrt c \u2192\n    (\u00ac \u2200 z \u2208 Nat.digits 10 (Nat.sqrt c), z = 0 \u2228 z = 1) \u2192\n    a < 10^k \u2192 a % 10 = 1 \u2192 (\u2200 z \u2208 Nat.digits 10 a, z = 0 \u2228 z = 1) \u2192\n    \u00ac \u2200 z \u2208 Nat.digits 10 ((a+10^k*Nat.sqrt c)^2+Nat.sqrt c), z = 0 \u2228 z = 1"
+  ],
+  "sha256": "9d84d8283fd1cb57c660d25eaf42a6bb75ed722c3f20cd37304eb21b46a06939",
+  "blob": "0433159559fdd409f371969424dd72caf7b9f6bb",
+  "guard": "OMA guard: ok"
+}

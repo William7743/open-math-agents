@@ -1,0 +1,1 @@
+'A352148.odd_shift_residue_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

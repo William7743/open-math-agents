@@ -1,0 +1,6 @@
+'A352148.bounded_fourteen_digits_inline_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A352148.core_mask_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A352148.ratio_impossible_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a352148_R1_H2_R1.quotient_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a352148_R1_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a352148_R1_H2_R1.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
