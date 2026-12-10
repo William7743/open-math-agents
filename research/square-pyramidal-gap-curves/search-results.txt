@@ -1,0 +1,16 @@
+C in the program output denotes the integer index c. The odd coordinate is X=2c+1. Endpoints in these logs are inclusive.
+
+MISS 8782 C=75000000..124999999 |d|=1..25000 square_tests=3008906 seconds=34.1222
+MISS 5323 C=75000000..124999999 |d|=1..25000 square_tests=4367736 seconds=39.0054
+MISS 8782 C=-125000000..-75000001 |d|=1..25000 square_tests=3518988 seconds=31.3484
+MISS 5323 C=-125000000..-75000001 |d|=1..25000 square_tests=3624006 seconds=36.5383
+MISS 8782 C=125000000..299999999 |d|=1..25000 square_tests=10532577 seconds=19.4525
+MISS 5323 C=125000000..299999999 |d|=1..25000 square_tests=15287183 seconds=27.4397
+MISS 8782 C=-300000000..-125000001 |d|=1..25000 square_tests=12318000 seconds=18.6999
+MISS 5323 C=-300000000..-125000001 |d|=1..25000 square_tests=12683125 seconds=16.9351
+MISS 8782 C=-125000000..-75000001 |d|=25001..40000 square_tests=127561 seconds=11.8476
+MISS 5323 C=-125000000..-75000001 |d|=25001..40000 square_tests=162620 seconds=11.455
+MISS 8782 C=75000000..124999999 |d|=25001..40000 square_tests=126550 seconds=5.80665
+MISS 5323 C=75000000..124999999 |d|=25001..40000 square_tests=161356 seconds=5.12034
+int128 baseline and finite-difference search match on 1,510 cases
+independent Python sum-of-squares enumeration agrees on 1,716 cases
