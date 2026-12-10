@@ -1,0 +1,154 @@
+{
+  "compressed_sha256": "9a2e9723342872c95327c5bc194f5d22764b87f079047bcffcba359abf5cc7b5",
+  "data_sha256": "f64e710e848585dbf7b5fa45fd226d238d878148de8e49918a79ec1312e60149",
+  "wall_seconds": 7.176,
+  "networkx_validated_catalogue_rows": 26,
+  "networkx_validated_synthetic_rows": [
+    [
+      190,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      189,
+      1,
+      0,
+      1,
+      0
+    ]
+  ],
+  "candidate_edge_counts": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91
+  ],
+  "totals": {
+    "graphs": 477142,
+    "graphs_with_candidates": 4713,
+    "candidates": 8287,
+    "graphs_with_extensions": 0,
+    "extensions": 0,
+    "graphs_with_saturated_candidates": 95,
+    "saturated_candidates": 99,
+    "graphs_with_saturated_extensions": 0,
+    "saturated_extensions": 0
+  },
+  "by_edges": {
+    "85": {
+      "graphs": 4,
+      "graphs_with_candidates": 4,
+      "candidates": 16,
+      "graphs_with_extensions": 0,
+      "extensions": 0,
+      "graphs_with_saturated_candidates": 0,
+      "saturated_candidates": 0,
+      "graphs_with_saturated_extensions": 0,
+      "saturated_extensions": 0
+    },
+    "86": {
+      "graphs": 92,
+      "graphs_with_candidates": 71,
+      "candidates": 252,
+      "graphs_with_extensions": 0,
+      "extensions": 0,
+      "graphs_with_saturated_candidates": 0,
+      "saturated_candidates": 0,
+      "graphs_with_saturated_extensions": 0,
+      "saturated_extensions": 0
+    },
+    "87": {
+      "graphs": 1374,
+      "graphs_with_candidates": 483,
+      "candidates": 1285,
+      "graphs_with_extensions": 0,
+      "extensions": 0,
+      "graphs_with_saturated_candidates": 0,
+      "saturated_candidates": 0,
+      "graphs_with_saturated_extensions": 0,
+      "saturated_extensions": 0
+    },
+    "88": {
+      "graphs": 11915,
+      "graphs_with_candidates": 1496,
+      "candidates": 2915,
+      "graphs_with_extensions": 0,
+      "extensions": 0,
+      "graphs_with_saturated_candidates": 0,
+      "saturated_candidates": 0,
+      "graphs_with_saturated_extensions": 0,
+      "saturated_extensions": 0
+    },
+    "89": {
+      "graphs": 52807,
+      "graphs_with_candidates": 1852,
+      "candidates": 2821,
+      "graphs_with_extensions": 0,
+      "extensions": 0,
+      "graphs_with_saturated_candidates": 0,
+      "saturated_candidates": 0,
+      "graphs_with_saturated_extensions": 0,
+      "saturated_extensions": 0
+    },
+    "90": {
+      "graphs": 122419,
+      "graphs_with_candidates": 752,
+      "candidates": 943,
+      "graphs_with_extensions": 0,
+      "extensions": 0,
+      "graphs_with_saturated_candidates": 40,
+      "saturated_candidates": 44,
+      "graphs_with_saturated_extensions": 0,
+      "saturated_extensions": 0
+    },
+    "91": {
+      "graphs": 151308,
+      "graphs_with_candidates": 55,
+      "candidates": 55,
+      "graphs_with_extensions": 0,
+      "extensions": 0,
+      "graphs_with_saturated_candidates": 55,
+      "saturated_candidates": 55,
+      "graphs_with_saturated_extensions": 0,
+      "saturated_extensions": 0
+    },
+    "92": {
+      "graphs": 99332,
+      "graphs_with_candidates": 0,
+      "candidates": 0,
+      "graphs_with_extensions": 0,
+      "extensions": 0,
+      "graphs_with_saturated_candidates": 0,
+      "saturated_candidates": 0,
+      "graphs_with_saturated_extensions": 0,
+      "saturated_extensions": 0
+    },
+    "93": {
+      "graphs": 33145,
+      "graphs_with_candidates": 0,
+      "candidates": 0,
+      "graphs_with_extensions": 0,
+      "extensions": 0,
+      "graphs_with_saturated_candidates": 0,
+      "saturated_candidates": 0,
+      "graphs_with_saturated_extensions": 0,
+      "saturated_extensions": 0
+    },
+    "94": {
+      "graphs": 4746,
+      "graphs_with_candidates": 0,
+      "candidates": 0,
+      "graphs_with_extensions": 0,
+      "extensions": 0,
+      "graphs_with_saturated_candidates": 0,
+      "saturated_candidates": 0,
+      "graphs_with_saturated_extensions": 0,
+      "saturated_extensions": 0
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "source": "https://users.cecs.anu.edu.au/~bdm/data/r38_27.g6.gz",
+  "compressed_sha256": "9a2e9723342872c95327c5bc194f5d22764b87f079047bcffcba359abf5cc7b5",
+  "data_sha256": "f64e710e848585dbf7b5fa45fd226d238d878148de8e49918a79ec1312e60149",
+  "count": 477142,
+  "edge_histogram": {
+    "85": 4,
+    "86": 92,
+    "87": 1374,
+    "88": 11915,
+    "89": 52807,
+    "90": 122419,
+    "91": 151308,
+    "92": 99332,
+    "93": 33145,
+    "94": 4746
+  },
+  "minimizers": [
+    "ZHoWE_JCd?sOACC?ccI?h?qf?_?GIWICJA?aAaSO`?`G`g?h_OAC?J@?I?OW",
+    "ZHoWE_JCd?sOACC?ccI?h?af?o?GIWICJA?aAaSO`?`G`g?h_OAC?J@?I?OW",
+    "ZHoWE_JCd@sOACC?ccG?h?qf?_?GIWICJA?aAaSO`?`G`g?h_OAC?J@?I?OW",
+    "ZHoWE_JCd@sOACC?ccG?h?af?o?GIWICJA?aAaSO`?`G`g?h_OAC?J@?I?OW"
+  ]
+}

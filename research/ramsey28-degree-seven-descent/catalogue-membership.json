@@ -1,0 +1,8 @@
+{
+  "checked_graphs": 477142,
+  "conditions": [
+    "triangle-free",
+    "no independent set of size 8"
+  ],
+  "compressed_sha256": "9a2e9723342872c95327c5bc194f5d22764b87f079047bcffcba359abf5cc7b5"
+}
