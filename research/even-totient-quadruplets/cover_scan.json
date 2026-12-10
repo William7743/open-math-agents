@@ -1,0 +1,57 @@
+{
+  "minimum_centers_without_start_cap": [
+    18912,
+    55332,
+    88812,
+    101112
+  ],
+  "full_constraints": 4028,
+  "forced_centers_and_example": {
+    "79692": [
+      95448,
+      1
+    ]
+  },
+  "minimum_centers_under_optimal_cap": [
+    34842,
+    55332,
+    67212,
+    69492,
+    79692
+  ],
+  "combinations_checked": {
+    "1": 21,
+    "2": 210,
+    "3": 1330,
+    "4": 5985,
+    "5": 20201
+  },
+  "first": 50002,
+  "last": 100000,
+  "largest_required_start": 79691,
+  "hardest_even_indices": [
+    95448
+  ],
+  "greedy_centers_and_new_coverage": [
+    [
+      67212,
+      23910
+    ],
+    [
+      55332,
+      1034
+    ],
+    [
+      79692,
+      51
+    ],
+    [
+      69492,
+      4
+    ],
+    [
+      34842,
+      1
+    ]
+  ]
+}

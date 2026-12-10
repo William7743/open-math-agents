@@ -1,0 +1,206 @@
+import Mathlib
+
+/-!
+The prime checker, factor-hint totient checker, and block composition adapt
+the Apache-2.0 proof by @advancedsuperintelligence (PR #37729,
+https://github.com/lefttosolve2/open-math-agents/pull/37729) in
+lefttosolve2/open-math-agents at bf7184fe7f32f5e73fbbde05239004f5e290b44c,
+proofs/OeisA236511.conjecture.R1.H1.lean (Git blob 9a6f6ee0a9c92ae0261c893a337af0baa7f211c4).
+Certificate20_generate.py generates the packed values from a fresh sieve.
+-/
+
+namespace Certificate20
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 20000
+
+private def smallPrimes : ℕ := @SMALL_PRIMES@
+
+set_option maxRecDepth 20000 in
+private theorem smallPrimes_sound :
+    ∀ i : Fin 513, smallPrimes.testBit i.val = true → i.val.Prime := by
+  decide +kernel
+
+private def denominator : ℕ := @DENOMINATOR@
+
+private theorem denominator_eq : denominator = Nat.factorial 512 := by decide +kernel
+
+private def primeFlag (n : ℕ) : Bool :=
+  if n ≤ 512 then smallPrimes.testBit n
+  else decide (n < 263169 ∧ n.gcd denominator = 1)
+
+private theorem primeFlag_sound {n : ℕ} (h : primeFlag n = true) : n.Prime := by
+  unfold primeFlag at h
+  split at h
+  · rename_i hn
+    exact smallPrimes_sound ⟨n, by omega⟩ h
+  · rename_i hn
+    obtain ⟨hr,hg⟩ := of_decide_eq_true h
+    by_contra hnp
+    have hsq := Nat.minFac_sq_le_self (by omega : 0 < n) hnp
+    have hi : n.minFac ≤ 512 := by
+      by_contra! hlarge
+      have hval := Nat.pow_le_pow_left hlarge 2
+      norm_num at hval
+      omega
+    have hfac := Nat.dvd_factorial (Nat.minFac_pos n) hi
+    rw [←denominator_eq] at hfac
+    have hdiv := Nat.dvd_gcd (Nat.minFac_dvd n) hfac
+    rw [hg] at hdiv
+    have := (Nat.minFac_prime (by omega : n ≠ 1)).two_le
+    have := Nat.dvd_one.mp hdiv
+    omega
+
+private def factorHint (n : ℕ) : ℕ :=
+@FACTOR_TABLE@
+
+private def witness (i : ℕ) : ℕ :=
+@WITNESS_TABLE@
+
+private def quadParameter (i : ℕ) : ℕ :=
+  (@QUAD_LITERAL@ >>> (14 * (i % @QUAD_COUNT@))) % 16384
+
+private theorem quadSound (i : ℕ) :
+    let t := quadParameter i
+    (30*t+11).Prime ∧ (30*t+13).Prime ∧ (30*t+17).Prime ∧ (30*t+19).Prime ∧
+      30*t+12 ∈ (@CENTERS@ : List ℕ) := by
+  let j : Fin @QUAD_COUNT@ := ⟨i % @QUAD_COUNT@, Nat.mod_lt _ (by decide)⟩
+  have tab : ∀ u : Fin @QUAD_COUNT@, let t := quadParameter u.val
+      (primeFlag (30*t+11) && primeFlag (30*t+13) &&
+        primeFlag (30*t+17) && primeFlag (30*t+19)) = true := by
+    decide +kernel
+  have heq : quadParameter j.val = quadParameter i := by simp [j, quadParameter]
+  have mem : ∀ u : Fin @QUAD_COUNT@,
+      30 * quadParameter u.val + 12 ∈ (@CENTERS@ : List ℕ) := by
+    decide +kernel
+  have hm := mem j
+  rw [heq] at hm
+  have h := tab j
+  dsimp only at h ⊢
+  rw [heq] at h
+  simp only [Bool.and_eq_true_iff] at h
+  exact ⟨primeFlag_sound h.1.1.1, primeFlag_sound h.1.1.2,
+    primeFlag_sound h.1.2, primeFlag_sound h.2, hm⟩
+
+private def phi : ℕ → ℕ → ℕ
+  | 0, n => n.totient
+  | fuel+1, n =>
+    if n = 1 then 1 else
+    let p := factorHint n
+    if p = 0 then (if primeFlag n then n-1 else n.totient)
+    else
+      let q := n / p
+      if primeFlag p && p*q == n then (if q % p = 0 then p else p-1) * phi fuel q
+      else n.totient
+
+private theorem phi_sound (fuel n : ℕ) : phi fuel n = n.totient := by
+  induction fuel generalizing n with
+  | zero => rfl
+  | succ fuel ih =>
+    by_cases hn : n = 1
+    · simp [hn,phi]
+    simp only [phi, if_neg hn]
+    split
+    · split
+      · rename_i hP
+        exact (Nat.totient_prime (primeFlag_sound hP)).symm
+      · rfl
+    · split
+      · rename_i checked
+        obtain ⟨pp,he⟩ := Bool.and_eq_true_iff.mp checked
+        have eq := beq_iff_eq.mp he
+        rw [ih]
+        split
+        · rename_i hd
+          have hh := Nat.totient_mul_of_prime_of_dvd (primeFlag_sound pp) (Nat.dvd_of_mod_eq_zero hd)
+          rw [eq] at hh
+          exact hh.symm
+        · rename_i hd
+          have hh := Nat.totient_mul_of_prime_of_not_dvd (primeFlag_sound pp)
+            (fun hdiv => hd (Nat.mod_eq_zero_of_dvd hdiv))
+          rw [eq] at hh
+          exact hh.symm
+      · rfl
+
+private def HasSplit (n : ℕ) : Prop :=
+  ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ x + y = n ∧
+    ∃ t : ℕ, 3 * x.totient + y.totient = 30*t+12 ∧
+      (30*t+11).Prime ∧ (30*t+13).Prime ∧ (30*t+17).Prime ∧ (30*t+19).Prime ∧
+      30*t+12 ∈ (@CENTERS@ : List ℕ)
+
+private def row (i : ℕ) : Bool :=
+  let n := 50002 + 2*i
+  let code := witness i
+  let x := code / @STRIDE@
+  let t := quadParameter (code % @STRIDE@)
+  decide (0 < x ∧ x < n) &&
+    (3 * phi 16 x + phi 16 (n-x) == 30*t+12)
+
+private theorem row_sound {i : ℕ} (h : row i = true) : HasSplit (50002 + 2*i) := by
+  let n := 50002 + 2*i
+  let code := witness i
+  let x := code / @STRIDE@
+  let t := quadParameter (code % @STRIDE@)
+  change (decide (0 < x ∧ x < n) &&
+    (3 * phi 16 x + phi 16 (n-x) == 30*t+12)) = true at h
+  obtain ⟨bounds, parts⟩ := Bool.and_eq_true_iff.mp h
+  have eq := beq_iff_eq.mp parts
+  rw [phi_sound, phi_sound] at eq
+  obtain ⟨hx, hxn⟩ := of_decide_eq_true bounds
+  change HasSplit n
+  exact ⟨x, n-x, hx, by omega, by omega, t, eq, quadSound (code % @STRIDE@)⟩
+
+private def scan (start : ℕ) : ℕ → Bool
+  | 0 => true
+  | m+1 => row (start+m) && scan start m
+
+private theorem scan_sound {start len i : ℕ}
+    (h : scan start len = true) (lo : start ≤ i) (hi : i < start+len) :
+    HasSplit (50002 + 2*i) := by
+  induction len with
+  | zero => omega
+  | succ len ih =>
+    obtain ⟨last, prev⟩ := Bool.and_eq_true_iff.mp h
+    by_cases e : i = start+len
+    · exact e ▸ row_sound last
+    · exact ih prev (by omega)
+
+private def Band (lo hi : ℕ) : Prop :=
+  ∀ i, lo ≤ i → i < hi → HasSplit (50002 + 2*i)
+
+private theorem joinBands {a b c : ℕ} (left : Band a b) (right : Band b c) :
+    Band a c := by
+  intro i lo hi
+  by_cases h : i < b
+  · exact left i lo h
+  · exact right i (by omega) hi
+
+private theorem checkedBand (start len : ℕ) (h : scan start len = true) :
+    Band start (start+len) :=
+  fun _ lo hi => scan_sound h lo hi
+
+@BLOCKS@
+
+/-- Every even index in this finite interval has a positive split with
+    the required prime quadruplet. -/
+theorem even_split_five (n : ℕ) (lo : 50000 < n) (hi : n ≤ @LAST@) (even : Even n) :
+    ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ x + y = n ∧
+      ∃ t : ℕ, 3 * x.totient + y.totient = 30*t+12 ∧
+        (30*t+11).Prime ∧ (30*t+13).Prime ∧ (30*t+17).Prime ∧ (30*t+19).Prime ∧
+        30*t+12 ∈ (@CENTERS@ : List ℕ) := by
+  obtain ⟨k, hk⟩ := even
+  have hidx := @ROOT_BAND@ (k - 25001) (by omega) (by omega)
+  have hEq : 50002 + 2*(k-25001) = n := by omega
+  rw [hEq] at hidx
+  exact hidx
+
+/-- The same certificate with the finite list of centers omitted. -/
+theorem even_split (n : ℕ) (lo : 50000 < n) (hi : n ≤ @LAST@) (even : Even n) :
+    ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ x + y = n ∧
+      ∃ t : ℕ, 3 * x.totient + y.totient = 30*t+12 ∧
+        (30*t+11).Prime ∧ (30*t+13).Prime ∧ (30*t+17).Prime ∧ (30*t+19).Prime := by
+  obtain ⟨x, y, hx, hy, hsum, t, ht, h₁, h₂, h₃, h₄, _⟩ :=
+    even_split_five n lo hi even
+  exact ⟨x, y, hx, hy, hsum, t, ht, h₁, h₂, h₃, h₄⟩
+
+end Certificate20
