@@ -1,0 +1,14 @@
+OMA.R_oeis_a351832_R1_H2_R1.good_factors    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a351832_R1_H2_R1.square_residue    propext
+OMA.R_oeis_a351832_R1_H2_R1.one_bad_factor    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a351832_R1_H2_R1.eisenstein_six    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a351832_R1_H2_R1.lift_six    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a351832_R1_H2_R1.even_sixth    propext
+OMA.R_oeis_a351832_R1_H2_R1.avoid_factors    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a351832_R1_H2_R1.local_norm    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a351832_R1_H2_R1.large_shift    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a351832_R1_H2_R1.normalization    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a351832_R1_H2_R1.represented_in_progression    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a351832_R1_H2_R1.of_prime_values    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a351832_R1_H2_R1.ordered_witness    propext, Quot.sound
+OMA.R_oeis_a351832_R1_H2_R1.main    propext, Classical.choice, Quot.sound
