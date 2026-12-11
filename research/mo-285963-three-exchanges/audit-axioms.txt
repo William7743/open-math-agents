@@ -1,0 +1,6 @@
+'William7743.ThreeExchanges.sparse_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'William7743.ThreeExchanges.exit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'William7743.ThreeExchanges.first_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'William7743.ThreeExchanges.exchange_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'William7743.ThreeExchanges.three_exchanges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
