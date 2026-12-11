@@ -1,0 +1,707 @@
+{
+  "rule": "Pair [p,r] excludes k mod (p-1) = r. Each step covers every multiple of d below period not divisible by next_divisor.",
+  "cascade": {
+    "count": 9,
+    "max_prime": 31,
+    "pairs": [
+      [
+        5,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        17,
+        4
+      ],
+      [
+        17,
+        12
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        31,
+        18
+      ],
+      [
+        31,
+        24
+      ]
+    ]
+  },
+  "steps": [
+    {
+      "d": 2,
+      "next_divisor": 4,
+      "period": 4,
+      "coverage": [
+        {
+          "p": 5,
+          "r": 2,
+          "t": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "next_divisor": 12,
+      "period": 12,
+      "coverage": [
+        {
+          "p": 7,
+          "r": 2,
+          "t": [
+            8
+          ]
+        },
+        {
+          "p": 7,
+          "r": 4,
+          "t": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "d": 12,
+      "next_divisor": 24,
+      "period": 48,
+      "coverage": [
+        {
+          "p": 17,
+          "r": 4,
+          "t": [
+            36
+          ]
+        },
+        {
+          "p": 17,
+          "r": 12,
+          "t": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "d": 24,
+      "next_divisor": 120,
+      "period": 120,
+      "coverage": [
+        {
+          "p": 11,
+          "r": 2,
+          "t": [
+            72
+          ]
+        },
+        {
+          "p": 11,
+          "r": 6,
+          "t": [
+            96
+          ]
+        },
+        {
+          "p": 31,
+          "r": 18,
+          "t": [
+            48
+          ]
+        },
+        {
+          "p": 31,
+          "r": 24,
+          "t": [
+            24
+          ]
+        }
+      ]
+    }
+  ],
+  "finite_test": {
+    "first": 2,
+    "last": 50000,
+    "stride": 2,
+    "tested": 25000,
+    "uncovered": [],
+    "count": 37,
+    "max_prime": 101,
+    "pairs": [
+      [
+        5,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        17,
+        4
+      ],
+      [
+        17,
+        12
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        31,
+        18
+      ],
+      [
+        31,
+        24
+      ],
+      [
+        101,
+        20
+      ],
+      [
+        101,
+        40
+      ],
+      [
+        101,
+        60
+      ],
+      [
+        29,
+        16
+      ],
+      [
+        43,
+        18
+      ],
+      [
+        43,
+        24
+      ],
+      [
+        23,
+        4
+      ],
+      [
+        23,
+        8
+      ],
+      [
+        23,
+        14
+      ],
+      [
+        67,
+        6
+      ],
+      [
+        67,
+        18
+      ],
+      [
+        67,
+        24
+      ],
+      [
+        23,
+        16
+      ],
+      [
+        67,
+        12
+      ],
+      [
+        67,
+        54
+      ],
+      [
+        47,
+        12
+      ],
+      [
+        59,
+        12
+      ],
+      [
+        59,
+        36
+      ],
+      [
+        47,
+        2
+      ],
+      [
+        47,
+        8
+      ],
+      [
+        47,
+        14
+      ],
+      [
+        47,
+        16
+      ],
+      [
+        47,
+        22
+      ],
+      [
+        47,
+        26
+      ],
+      [
+        47,
+        44
+      ],
+      [
+        53,
+        28
+      ],
+      [
+        79,
+        30
+      ],
+      [
+        83,
+        70
+      ]
+    ]
+  },
+  "checks": [
+    {
+      "p": 5,
+      "r": 2,
+      "half_sum_mod_p": 3,
+      "nonzero_differences": 4
+    },
+    {
+      "p": 7,
+      "r": 2,
+      "half_sum_mod_p": 6,
+      "nonzero_differences": 6
+    },
+    {
+      "p": 7,
+      "r": 4,
+      "half_sum_mod_p": 1,
+      "nonzero_differences": 6
+    },
+    {
+      "p": 17,
+      "r": 4,
+      "half_sum_mod_p": 4,
+      "nonzero_differences": 16
+    },
+    {
+      "p": 17,
+      "r": 12,
+      "half_sum_mod_p": 10,
+      "nonzero_differences": 16
+    },
+    {
+      "p": 11,
+      "r": 2,
+      "half_sum_mod_p": 4,
+      "nonzero_differences": 10
+    },
+    {
+      "p": 11,
+      "r": 6,
+      "half_sum_mod_p": 3,
+      "nonzero_differences": 10
+    },
+    {
+      "p": 31,
+      "r": 18,
+      "half_sum_mod_p": 18,
+      "nonzero_differences": 30
+    },
+    {
+      "p": 31,
+      "r": 24,
+      "half_sum_mod_p": 27,
+      "nonzero_differences": 30
+    },
+    {
+      "p": 101,
+      "r": 20,
+      "half_sum_mod_p": 19,
+      "nonzero_differences": 100
+    },
+    {
+      "p": 101,
+      "r": 40,
+      "half_sum_mod_p": 79,
+      "nonzero_differences": 100
+    },
+    {
+      "p": 101,
+      "r": 60,
+      "half_sum_mod_p": 45,
+      "nonzero_differences": 100
+    },
+    {
+      "p": 29,
+      "r": 16,
+      "half_sum_mod_p": 14,
+      "nonzero_differences": 28
+    },
+    {
+      "p": 43,
+      "r": 18,
+      "half_sum_mod_p": 23,
+      "nonzero_differences": 42
+    },
+    {
+      "p": 43,
+      "r": 24,
+      "half_sum_mod_p": 35,
+      "nonzero_differences": 42
+    },
+    {
+      "p": 23,
+      "r": 4,
+      "half_sum_mod_p": 9,
+      "nonzero_differences": 22
+    },
+    {
+      "p": 23,
+      "r": 8,
+      "half_sum_mod_p": 17,
+      "nonzero_differences": 22
+    },
+    {
+      "p": 23,
+      "r": 14,
+      "half_sum_mod_p": 8,
+      "nonzero_differences": 22
+    },
+    {
+      "p": 67,
+      "r": 6,
+      "half_sum_mod_p": 56,
+      "nonzero_differences": 66
+    },
+    {
+      "p": 67,
+      "r": 18,
+      "half_sum_mod_p": 65,
+      "nonzero_differences": 66
+    },
+    {
+      "p": 67,
+      "r": 24,
+      "half_sum_mod_p": 41,
+      "nonzero_differences": 66
+    },
+    {
+      "p": 23,
+      "r": 16,
+      "half_sum_mod_p": 4,
+      "nonzero_differences": 22
+    },
+    {
+      "p": 67,
+      "r": 12,
+      "half_sum_mod_p": 62,
+      "nonzero_differences": 66
+    },
+    {
+      "p": 67,
+      "r": 54,
+      "half_sum_mod_p": 34,
+      "nonzero_differences": 66
+    },
+    {
+      "p": 47,
+      "r": 12,
+      "half_sum_mod_p": 23,
+      "nonzero_differences": 46
+    },
+    {
+      "p": 59,
+      "r": 12,
+      "half_sum_mod_p": 37,
+      "nonzero_differences": 58
+    },
+    {
+      "p": 59,
+      "r": 36,
+      "half_sum_mod_p": 12,
+      "nonzero_differences": 58
+    },
+    {
+      "p": 47,
+      "r": 2,
+      "half_sum_mod_p": 41,
+      "nonzero_differences": 46
+    },
+    {
+      "p": 47,
+      "r": 8,
+      "half_sum_mod_p": 25,
+      "nonzero_differences": 46
+    },
+    {
+      "p": 47,
+      "r": 14,
+      "half_sum_mod_p": 46,
+      "nonzero_differences": 46
+    },
+    {
+      "p": 47,
+      "r": 16,
+      "half_sum_mod_p": 24,
+      "nonzero_differences": 46
+    },
+    {
+      "p": 47,
+      "r": 22,
+      "half_sum_mod_p": 34,
+      "nonzero_differences": 46
+    },
+    {
+      "p": 47,
+      "r": 26,
+      "half_sum_mod_p": 13,
+      "nonzero_differences": 46
+    },
+    {
+      "p": 47,
+      "r": 44,
+      "half_sum_mod_p": 46,
+      "nonzero_differences": 46
+    },
+    {
+      "p": 53,
+      "r": 28,
+      "half_sum_mod_p": 18,
+      "nonzero_differences": 52
+    },
+    {
+      "p": 79,
+      "r": 30,
+      "half_sum_mod_p": 78,
+      "nonzero_differences": 78
+    },
+    {
+      "p": 83,
+      "r": 70,
+      "half_sum_mod_p": 27,
+      "nonzero_differences": 82
+    }
+  ],
+  "uncovered_by_prime_ceiling": {
+    "31": {
+      "count": 225,
+      "first": [
+        120,
+        480,
+        600,
+        1200,
+        1320,
+        1440,
+        1560,
+        1800,
+        2400,
+        2520
+      ]
+    },
+    "37": {
+      "count": 225,
+      "first": [
+        120,
+        480,
+        600,
+        1200,
+        1320,
+        1440,
+        1560,
+        1800,
+        2400,
+        2520
+      ]
+    },
+    "41": {
+      "count": 225,
+      "first": [
+        120,
+        480,
+        600,
+        1200,
+        1320,
+        1440,
+        1560,
+        1800,
+        2400,
+        2520
+      ]
+    },
+    "43": {
+      "count": 150,
+      "first": [
+        120,
+        600,
+        1440,
+        1560,
+        1800,
+        2400,
+        2520,
+        2640,
+        3120,
+        3240
+      ]
+    },
+    "47": {
+      "count": 65,
+      "first": [
+        1560,
+        1800,
+        2640,
+        3120,
+        3240,
+        3960,
+        5760,
+        5880,
+        6480,
+        6720
+      ]
+    },
+    "53": {
+      "count": 40,
+      "first": [
+        1560,
+        1800,
+        3120,
+        3240,
+        5880,
+        6480,
+        6720,
+        8160,
+        9840,
+        11040
+      ]
+    },
+    "59": {
+      "count": 20,
+      "first": [
+        1560,
+        3240,
+        5880,
+        6480,
+        6720,
+        8160,
+        9840,
+        16920,
+        20280,
+        25080
+      ]
+    },
+    "61": {
+      "count": 20,
+      "first": [
+        1560,
+        3240,
+        5880,
+        6480,
+        6720,
+        8160,
+        9840,
+        16920,
+        20280,
+        25080
+      ]
+    },
+    "67": {
+      "count": 5,
+      "first": [
+        1560,
+        8160,
+        25080,
+        29280,
+        34320
+      ]
+    },
+    "71": {
+      "count": 5,
+      "first": [
+        1560,
+        8160,
+        25080,
+        29280,
+        34320
+      ]
+    },
+    "73": {
+      "count": 5,
+      "first": [
+        1560,
+        8160,
+        25080,
+        29280,
+        34320
+      ]
+    },
+    "79": {
+      "count": 4,
+      "first": [
+        1560,
+        8160,
+        25080,
+        34320
+      ]
+    },
+    "83": {
+      "count": 2,
+      "first": [
+        8160,
+        34320
+      ]
+    },
+    "89": {
+      "count": 2,
+      "first": [
+        8160,
+        34320
+      ]
+    },
+    "97": {
+      "count": 2,
+      "first": [
+        8160,
+        34320
+      ]
+    },
+    "101": {
+      "count": 0,
+      "first": []
+    }
+  }
+}
