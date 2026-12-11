@@ -1,0 +1,7 @@
+Adjacent primes q<=10000, last q=9973, exact S=P+T checks passed=1228
+2 S ln(y) >= 3 L violations=13, last p=79 q=83 L=648 S=108 P=75 T=33 S*ln(y)/L=1.472946869265533 T*ln(y)/L=0.4500670989422461
+5 T ln(y) <= 4 L violations=0, last none
+q>=5000 windows=560
+minimum S ratio p=5009 q=5011 L=20040 S=1943 P=1187 T=756 S*ln(y)/L=1.652013600373927 T*ln(y)/L=0.6427803818233086
+maximum T ratio p=9857 q=9859 L=39432 S=3605 P=2076 T=1529 S*ln(y)/L=1.681481273147851 T*ln(y)/L=0.713171946364234
+Numerical only (long double log), minimum absolute distances from 1.5 and 0.8: 0.0002882038309526176 and 0.03216860785577509
