@@ -1,0 +1,19 @@
+OMA.R_oeis_a108068_R1_H2_R2.reverse_order    propext
+OMA.R_oeis_a108068_R1_H2_R2.exchange    propext
+OMA.R_oeis_a108068_R1_H2_R2.power_window    propext, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.longer_left    propext, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.curvature    propext, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.digit_drift    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.binomial_step    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.excess_dvd    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.valuation_budget    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.excess_budget    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.weight_strict    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.chain_budget    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.shared_budget    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.chain_screen    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.extract_chain    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.attach_unit    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.fact_eq_of_small    propext, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.ordered_bound    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a108068_R1_H2_R2.main    propext, Classical.choice, Quot.sound
