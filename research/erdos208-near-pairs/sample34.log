@@ -1,0 +1,11 @@
+L=14 anchors=821 maxU=0 X_U=4900 maxV=3 X_V=9996 3U>L=0 3V>L=0 maxWindow=6
+L=15 anchors=1638 maxU=0 X_U=8205 maxV=3 X_V=9990 3U>L=0 3V>L=0 maxWindow=6
+L=16 anchors=3073 maxU=0 X_U=16384 maxV=3 X_V=18368 3U>L=0 3V>L=0 maxWindow=7
+L=17 anchors=5783 maxU=0 X_U=32776 maxV=3 X_V=110874 3U>L=0 3V>L=0 maxWindow=8
+L=18 anchors=10923 maxU=1 X_U=198756 maxV=3 X_V=110862 3U>L=0 3V>L=0 maxWindow=8
+L=19 anchors=20696 maxU=1 X_U=477527 maxV=3 X_V=451611 3U>L=0 3V>L=0 maxWindow=8
+L=20 anchors=39321 maxU=1 X_U=477520 maxV=3 X_V=451600 3U>L=0 3V>L=0 maxWindow=8
+L=21 anchors=74898 maxU=2 X_U=1175790 maxV=4 X_V=1737078 3U>L=0 3V>L=0 maxWindow=9
+L=22 anchors=142988 maxU=3 X_U=3266384 maxV=4 X_V=1737076 3U>L=0 3V>L=0 maxWindow=9
+L=23 anchors=273542 maxU=2 X_U=3218321 maxV=3 X_V=3294727 3U>L=0 3V>L=0 maxWindow=9
+L=24 anchors=524288 maxU=3 X_U=11159952 maxV=4 X_V=4657344 3U>L=0 3V>L=0 maxWindow=9

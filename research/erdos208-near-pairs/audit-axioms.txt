@@ -1,0 +1,33 @@
+SquarePairs.spaced_card    propext, Classical.choice, Quot.sound
+SquarePairs.paired_cover    propext, Classical.choice, Quot.sound
+SquarePairs.fixed_square    propext, Classical.choice, Quot.sound
+SquarePairs.next_outside    propext, Classical.choice, Quot.sound
+SquarePairs.fixed_cofactor    propext, Classical.choice, Quot.sound
+SquarePairs.cofactor_product    propext
+SquarePairs.prime_offset    propext, Classical.choice, Quot.sound
+SquarePairs.cofactor_offset    propext, Classical.choice, Quot.sound
+SquarePairs.small_index    propext, Classical.choice, Quot.sound
+SquarePairs.recover_cofactor    propext, Classical.choice, Quot.sound
+SquarePairs.transfer    propext, Classical.choice, Quot.sound
+SquarePairs.tail_step    propext, Quot.sound
+SquarePairs.tail_sum    propext, Classical.choice, Quot.sound
+SquarePairs.tail_count    propext, Classical.choice, Quot.sound
+SquarePairs.incidence    propext, Classical.choice, Quot.sound
+SquarePairs.exceptional_incidence    propext, Classical.choice, Quot.sound
+SquarePairs.exceptional_count    propext, Classical.choice, Quot.sound
+SquarePairs.half_growth    propext, Classical.choice, Quot.sound
+SquarePairs.small_part    propext, Classical.choice, Quot.sound
+SquarePairs.scale_growth    propext, Classical.choice, Quot.sound
+SquarePairs.scale_log    propext, Classical.choice, Quot.sound
+SquarePairs.dyadic_scale    propext, Classical.choice, Quot.sound
+SquarePairs.large_start_count    propext, Classical.choice, Quot.sound
+SquarePairs.logarithmic_exceptions    propext, Classical.choice, Quot.sound
+SquarePairs.exceptional_density    propext, Classical.choice, Quot.sound
+SquarePairs.odd_step    propext, Quot.sound
+SquarePairs.odd_sum    propext, Classical.choice, Quot.sound
+SquarePairs.small_square_count    propext, Classical.choice, Quot.sound
+SquarePairs.supply_inequality    propext, Classical.choice, Quot.sound
+SquarePairs.sparse_supply    propext, Classical.choice, Quot.sound
+OMA.R_Erdos208_erdos_208_variants_log_bound_R3_H2_R1.window_bound    propext, Classical.choice, Quot.sound
+OMA.R_Erdos208_erdos_208_variants_log_bound_R3_H2_R1.eventual_supply    propext, Classical.choice, Quot.sound
+OMA.R_Erdos208_erdos_208_variants_log_bound_R3_H2_R1.main    propext, Classical.choice, Quot.sound
