@@ -1,0 +1,18 @@
+{
+  "fractional_digits": "14159265358979323846",
+  "ordered_pairs": [
+    {
+      "length": 1,
+      "starts": 20,
+      "exact": 48,
+      "projected": 202
+    },
+    {
+      "length": 16,
+      "starts": 5,
+      "exact": 5,
+      "projected": 5
+    }
+  ],
+  "second_moment_cases": 90
+}
