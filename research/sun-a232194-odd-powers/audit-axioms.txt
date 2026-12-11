@@ -1,0 +1,15 @@
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.large_power    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.gap_power    propext
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.odd_unique    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.value_lt    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.square_gap    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.square_count    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.square_mass    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.split_factor    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.combine_factors    propext, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.first_split    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.second_split    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.cube_count    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.threshold_bound    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.odd_mass    propext, Classical.choice, Quot.sound
+OMA.R_OeisA232194_conjecture_6_R1_H2_R2.main    propext, Classical.choice, Quot.sound

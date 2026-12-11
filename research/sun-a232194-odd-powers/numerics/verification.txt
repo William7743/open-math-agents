@@ -1,0 +1,5 @@
+Trial division passed for n = 1001
+Trial division passed for n = 1181
+Trial division passed for n = 1638
+Trial division passed for n = 10000
+All 9000 recorded comparisons and summary statistics checked.
