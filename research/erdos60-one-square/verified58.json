@@ -1,0 +1,26 @@
+{
+  "sha256": "9a8878efb8432c15594dabf9f1463c53719c39f7e7730838dfa0acc4a19071ae",
+  "names": [
+    "OneSquare.c_eq",
+    "OneSquare.energy",
+    "OneSquare.degree_sum",
+    "OneSquare.edge_gain",
+    "OneSquare.ordered",
+    "OneSquare.wedge",
+    "OneSquare.old_score",
+    "OneSquare.new_score",
+    "OneSquare.score_flip",
+    "OneSquare.copy_gain",
+    "OneSquare.gain_by_pairs",
+    "OneSquare.c_flip",
+    "OneSquare.at_most_one",
+    "OneSquare.split_count",
+    "OneSquare.move_count",
+    "OneSquare.edge_ceiling",
+    "OneSquare.critical_bound",
+    "OneSquare.increment_two",
+    "OneSquare.matching",
+    "OneSquare.disproof_criterion"
+  ],
+  "dependency_sha256": "144892e5cf4e3c3b42dd8f0e6618f27684b520cbbaeec4b93b144761dc19899a"
+}
