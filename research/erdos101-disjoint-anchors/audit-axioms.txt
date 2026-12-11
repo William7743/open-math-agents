@@ -1,0 +1,15 @@
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.cut_count    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.simultaneous_cut    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.choose_support    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.pencil_load    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.conflict_cover    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.separate_colors    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.exact_pair_counts    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.line_pattern    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.force_large_anchors    propext, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.absorb_conflicts    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.peel    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.sparse_after_peeling    propext, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.cut_verified    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.own_color    propext, Classical.choice, Quot.sound
+OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R2_H2_R4_H2_R1_H2_R1.main    propext, Classical.choice, Quot.sound
