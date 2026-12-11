@@ -1,0 +1,14 @@
+Ordered27.start_squares    propext, Classical.choice, Quot.sound
+Ordered27.odd_sum_sq_clear_five    propext, Quot.sound
+Ordered27.residue5    propext, Classical.choice, Quot.sound
+Ordered27.rotate5    propext, Classical.choice, Quot.sound
+Ordered27.rotate7    propext, Classical.choice, Quot.sound
+Ordered27.balanced_five    propext, Classical.choice, Quot.sound
+Ordered27.balanced_seven    propext, Classical.choice, Quot.sound
+Ordered27.balanced_of_squarefree    propext, Classical.choice, Quot.sound
+Ordered27.binary_witness    propext, Classical.choice, Quot.sound
+Ordered27.binary_reverse    propext, Quot.sound
+Ordered27.positive_of_local_kernel    propext, Classical.choice, Quot.sound
+Ordered27.covered_classes    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a275678_R2_H3_R1.main    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a275678_R2_H3_R1.necessary    propext, Quot.sound
