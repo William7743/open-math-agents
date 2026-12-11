@@ -1,0 +1,31 @@
+{
+  "scope": "Finite checks only. Last k//2 decimal digits of 5^k, units at position 0.",
+  "modulus": 1024,
+  "h1_residue_count": 77,
+  "H1": {
+    "inclusive_range": [
+      59,
+      200000
+    ],
+    "checked": 15074,
+    "max_first_zero": 114,
+    "maximizers": [
+      16431
+    ],
+    "no_zero": [],
+    "smallest_exception": null
+  },
+  "unfiltered": {
+    "inclusive_range": [
+      59,
+      10000
+    ],
+    "checked": 9942,
+    "max_first_zero": 99,
+    "maximizers": [
+      4081
+    ],
+    "no_zero": [],
+    "smallest_exception": null
+  }
+}
