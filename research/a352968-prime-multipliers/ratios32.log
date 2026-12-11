@@ -1,0 +1,27 @@
+N 10000000 max 20170516 naive matched 1000
+missing_2_to_c 0
+nondiv_m 0
+nondiv_u 0
+nondiv_v 0
+prime 330887
+r_lt_c 0
+r_ne_c+1 0
+s_ne_r+1 0
+max c 9 i=508841 window 1027924 513963 57107 571070 628177
+max r 10 i=508841 window 1027924 513963 57107 571070 628177
+max s 11 i=508841 window 1027924 513963 57107 571070 628177
+2,3,4 count=293267 i=10 window 10 12 5 15 20
+3,4,5 count=31588 i=39 window 68 39 13 52 65
+4,5,6 count=5240 i=283 window 294 284 71 355 426
+5,6,7 count=680 i=44992 window 45515 45524 9103 54618 63721
+6,7,8 count=92 i=20980 window 21238 21234 3539 24773 28312
+7,8,9 count=15 i=446271 window 450830 450821 64403 515224 579627
+8,9,10 count=3 i=949157 window 958530 958504 119813 1078317 1198130
+9,10,11 count=2 i=508841 window 1027924 513963 57107 571070 628177
+record i=10 q=5 c=2 r=3 s=4 missing_d=0
+record i=39 q=13 c=3 r=4 s=5 missing_d=0
+record i=283 q=71 c=4 r=5 s=6 missing_d=0
+record i=20980 q=3539 c=6 r=7 s=8 missing_d=0
+record i=446271 q=64403 c=7 r=8 s=9 missing_d=0
+record i=508841 q=57107 c=9 r=10 s=11 missing_d=0
+fixed points i=1..500000 count=38
