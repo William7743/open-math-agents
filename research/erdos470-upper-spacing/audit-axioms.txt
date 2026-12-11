@@ -1,0 +1,9 @@
+OMA.R_Erdos470_erdos_470_parts_ii_R3_H2_R2_H2_R3.exponent_lower    propext
+OMA.R_Erdos470_erdos_470_parts_ii_R3_H2_R2_H2_R3.spacing    propext, Classical.choice, Quot.sound
+OMA.R_Erdos470_erdos_470_parts_ii_R3_H2_R2_H2_R3.upper_arithmetic    propext, Classical.choice, Quot.sound
+OMA.R_Erdos470_erdos_470_parts_ii_R3_H2_R2_H2_R3.bad_count    propext, Classical.choice, Quot.sound
+OMA.R_Erdos470_erdos_470_parts_ii_R3_H2_R2_H2_R3.detect    propext, Classical.choice, Quot.sound
+OMA.R_Erdos470_erdos_470_parts_ii_R3_H2_R2_H2_R3.window    propext, Classical.choice, Quot.sound
+OMA.R_Erdos470_erdos_470_parts_ii_R3_H2_R2_H2_R3.ordered    propext, Classical.choice, Quot.sound
+OMA.R_Erdos470_erdos_470_parts_ii_R3_H2_R2_H2_R3.residues    propext
+OMA.R_Erdos470_erdos_470_parts_ii_R3_H2_R2_H2_R3.main    propext, Classical.choice, Quot.sound
