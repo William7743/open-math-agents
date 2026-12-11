@@ -1,0 +1,20 @@
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.power_gap    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.prime_base_divides    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.rigid_exponent    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.consecutive_rigidity    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.simultaneous_residue    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.one_prime_and_sieve    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.fermat_mod_twelve    propext, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.prefix_residues    propext, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.remove_predecessor    propext, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.term_affine    propext, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.avoid_slope_unit    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.modulus_transfer    propext, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.padded_local    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.prime_in_each_position    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.strip_power_prefix    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.next_safe    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.predecessor_prime    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.eight_witness    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.exact_nine    propext, Classical.choice, Quot.sound
+OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R2_H1_R1.main    propext, Classical.choice, Quot.sound
