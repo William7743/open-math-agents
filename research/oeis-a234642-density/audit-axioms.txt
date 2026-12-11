@@ -1,0 +1,12 @@
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.prime_classes    propext, Quot.sound
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.split_count    propext, Classical.choice, Quot.sound
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.class_count    propext, Classical.choice, Quot.sound
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.log_floor    propext, Classical.choice, Quot.sound
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.compare_counts    propext, Classical.choice, Quot.sound
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.balance    propext, Classical.choice, Quot.sound
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.compatible    propext, Classical.choice, Quot.sound
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.reflect_sum    propext, Classical.choice, Quot.sound
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.class_size    propext, Classical.choice, Quot.sound
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.compare_term    propext, Classical.choice, Quot.sound
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.density_of_balance    propext, Classical.choice, Quot.sound
+OMA.R_OeisA234642_conjecture_R2_H1_R1_H2_R1_H1_R1.main    propext, Classical.choice, Quot.sound
