@@ -1,0 +1,10 @@
+{
+  "head": "a4b89ef9ed948c0a82f7fd2ab73870b7e2808311",
+  "number": 203639,
+  "blob": "9753303b4107ba2f368025d5c3f8c7b5f844afd7",
+  "state": "open",
+  "merged": false,
+  "main": "27a4312e101064c6c8f12c587e1f3478cb938cfa",
+  "parent_status": 404,
+  "path": "reductions/oeis-a306521.R1.H2.R1.lean"
+}
