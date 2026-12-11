@@ -1,0 +1,12 @@
+{
+  "sha256": "5aad328ddcbc3ec7eb25846f48c91c8e1d059364bb6e669ef779c598ce5c8f1d",
+  "names": [
+    "RadiusFans.incidence",
+    "RadiusFans.mass",
+    "RadiusFans.pair_mass",
+    "RadiusFans.moment",
+    "RadiusFans.colored_bound",
+    "RadiusFans.no_mono_bound",
+    "RadiusFans.at_least_102"
+  ]
+}

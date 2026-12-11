@@ -1,0 +1,7 @@
+'RadiusFans.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiusFans.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiusFans.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiusFans.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiusFans.colored_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiusFans.no_mono_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiusFans.at_least_102' depends on axioms: [propext, Classical.choice, Quot.sound]
