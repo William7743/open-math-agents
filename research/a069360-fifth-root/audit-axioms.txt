@@ -1,0 +1,5 @@
+OMA.R_oeis_a069360_R1_H2_R2.power_shape    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069360_R1_H2_R2.gap    propext, Quot.sound
+OMA.R_oeis_a069360_R1_H2_R2.fifth_root_bound    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069360_R1_H2_R2.interval_residues    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069360_R1_H2_R2.main    propext, Classical.choice, Quot.sound
