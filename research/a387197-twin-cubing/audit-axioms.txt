@@ -1,0 +1,12 @@
+OMA.R_oeis_a387197_R1_H2_R2.nonresidues    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a387197_R1_H2_R2.mod_three    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a387197_R1_H2_R2.mod_five    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a387197_R1_H2_R2.power_one    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a387197_R1_H2_R2.power_minus    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a387197_R1_H2_R2.cubing    propext, Quot.sound
+OMA.R_oeis_a387197_R1_H2_R2.twin_orbits    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a387197_R1_H2_R2.fast_table    propext, Quot.sound
+OMA.R_oeis_a387197_R1_H2_R2.orbit_table    propext
+OMA.R_oeis_a387197_R1_H2_R2.check_tables    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a387197_R1_H2_R2.finite_exclusion    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a387197_R1_H2_R2.main    propext, Classical.choice, Quot.sound
