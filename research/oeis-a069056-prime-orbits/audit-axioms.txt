@@ -1,0 +1,11 @@
+OMA.R_oeis_a069056_R2_H2_R1.predecessor    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069056_R2_H2_R1.primitive_jump    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069056_R2_H2_R1.descent_mem    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069056_R2_H2_R1.large_escape    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069056_R2_H2_R1.small_support    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069056_R2_H2_R1.escape_small    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069056_R2_H2_R1.descent_bound    propext, Quot.sound
+OMA.R_oeis_a069056_R2_H2_R1.escape_necessary    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069056_R2_H2_R1.finite_case    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069056_R2_H2_R1.seed_prime    propext, Classical.choice, Quot.sound
+OMA.R_oeis_a069056_R2_H2_R1.main    propext, Classical.choice, Quot.sound
