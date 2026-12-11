@@ -1,0 +1,5 @@
+RayHubs.unbounded    propext, Classical.choice, Quot.sound
+RayHubs.cuts    propext, Classical.choice, Quot.sound
+RayHubs.clique    propext, Classical.choice, Quot.sound
+RayHubs.proper    propext, Classical.choice, Quot.sound
+OMA.solution    propext, Classical.choice, Quot.sound
